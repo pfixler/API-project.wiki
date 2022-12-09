@@ -20,7 +20,7 @@ store = {
   },
   
   reviews: {
-    // When on a single spot, use the spot slice.
+    
     spot: {
       [reviewId]: {
         reviewData,
