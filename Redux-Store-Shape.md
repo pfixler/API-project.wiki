@@ -1,9 +1,9 @@
-## AirBnb Store Shape:
+# AirBnb Store Shape:
 
-```js
-store = {
-  session: {},
-  spots: {
+
+## store = {
+  ### session: {},
+  ### spots: {
     allSpots: {
       [spotId]: {
         spotData,
@@ -17,7 +17,7 @@ store = {
       },
     },
   },
-  reviews: {
+  ### reviews: {
     spot: {
       [reviewId]: {
         reviewData,
