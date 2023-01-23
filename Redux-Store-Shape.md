@@ -1,15 +1,14 @@
+## AirBnb Store Shape:
+
+```js
 store = {
   session: {},
   spots: {
-    
     allSpots: {
       [spotId]: {
         spotData,
       },
-      
-      optionalOrderedList: [],
     },
-    
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -18,9 +17,7 @@ store = {
       },
     },
   },
-  
   reviews: {
-    
     spot: {
       [reviewId]: {
         reviewData,
@@ -29,9 +26,7 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
-    
     user: {
       [reviewId]: {
         reviewData,
@@ -43,6 +38,5 @@ store = {
         },
         ReviewImages: [imagesData],
       },
-      optionalOrderedList: [],
     },
   },
